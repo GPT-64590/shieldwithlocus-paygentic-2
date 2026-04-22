@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# TS compile artifacts (tests + db have tsx-only sources)
+apps/agent/tests/**/*.js
+apps/agent/tests/**/*.js.map
+apps/agent/tests/**/*.d.ts
+apps/agent/tests/**/*.d.ts.map
+db/*.js
+db/*.js.map
+db/*.d.ts
+db/*.d.ts.map
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Locus credentials — NEVER commit
+.locus-token.txt
+locus-credentials.json
+
+# Firecrawl cache
+.firecrawl/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+*.pem
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Coverage & test output
+coverage/
+*.lcov
+.nyc_output/
+
+# Runtime state
+.pids
+*.pid
+*.seed
+*.pid.lock
+
+# Internal workflow docs — do not publish
+docs/superpowers/
+CLAUDE.md
+
+# Handoff notes — internal, not for public repo
+HANDOFF.md

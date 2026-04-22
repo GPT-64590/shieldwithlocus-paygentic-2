@@ -1,0 +1,25 @@
+{
+  "name": "@shield/agent",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^3.0.64",
+    "@hono/node-server": "^1.13.0",
+    "@shield/locus-client": "*",
+    "@shield/shared": "*",
+    "ai": "^6.0.168",
+    "drizzle-orm": "^0.45.0",
+    "hono": "^4.6.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11.0"
+  }
+}

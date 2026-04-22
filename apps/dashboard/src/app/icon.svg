@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <!-- Pentagonal shield filled with the brand lime -->
+  <path
+    d="M12 2.5 L20 6 V12 C20 17 16.5 20 12 21.5 C7.5 20 4 17 4 12 V6 Z"
+    fill="#d7ff4b"
+  />
+  <!-- Lock shackle stroked in the dark bg color so it reads as a cutout -->
+  <path
+    d="M10 11.5 V10 A2 2 0 0 1 14 10 V11.5"
+    fill="none"
+    stroke="#0f0f10"
+    stroke-width="1.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Lock body cutout -->
+  <rect x="9" y="11.5" width="6" height="5" rx="0.6" fill="#0f0f10" />
+  <!-- Keyhole back to lime so it shows through the lock -->
+  <circle cx="12" cy="14" r="0.8" fill="#d7ff4b" />
+</svg>

@@ -1,0 +1,40 @@
+{
+  "name": "shieldwithlocus",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Real-time security monitoring for BuildWithLocus services",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write .",
+    "db:generate": "drizzle-kit generate --config=db/drizzle.config.ts",
+    "db:migrate": "tsx db/migrate.ts",
+    "db:up": "podman run -d --name shield_postgres -e POSTGRES_USER=shield -e POSTGRES_PASSWORD=shield_local_dev -e POSTGRES_DB=shieldwithlocus -p 5433:5432 docker.io/postgres:16-alpine 2>/dev/null || podman start shield_postgres",
+    "db:down": "podman stop shield_postgres && podman rm shield_postgres"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "@types/pg": "^8.20.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "drizzle-kit": "^0.31.10",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.2",
+    "pg": "^8.20.0"
+  }
+}
